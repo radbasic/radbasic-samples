@@ -13,4 +13,7 @@
         <sample title="Controls Showcase" description="Project for testing and using all basic RAD Basic Controls." tag="ControlsShowCase#ControlsShowCase.vbp" />
         <sample title="User Control Demo" description="Project demo of creation of Users Control." tag="UserControlDemo#UserControlDemo.vbp" />
     </sampleGroup>
+    <sampleGroup title="ActiveX Controls">
+        <sample title="PDF Viewer" description="Project for testing PDF viewing functionality using Acrobat ActiveX control." tag="BasicPDFViewer#BasicPDFViewer.vbp" />
+    </sampleGroup>  
 </samples>
