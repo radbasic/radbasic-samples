@@ -3,17 +3,18 @@
     <sampleGroup title="Sample Apps">
         <sample title="Basic Notepad" featured="true" description="Simple clone of Windows Notepad with menus and dialogs." tag="basic_notepad#BasicNotepad.vbp" />
         <sample title="Basic Calculator" featured="true" description="Calculator with basic maths operations." tag="BasicCalculator#BasicCalculator.vbp" />
-        <sample title="OpenAI ChatGPT" featured="true" description="OpenAI interactive chat using ChatGPT public API." tag="OpenAI_ChatGPT#OpenAIChatGPT.vbp" />
     </sampleGroup>
     <sampleGroup title="Using RAD Basic Language">
         <sample title="Factorial" description="Project calculating Factorial of a number using recursion." tag="Factorial#Factorial.vbp" />
         <sample title="String Operations" description="Project for testing string operations support in RAD Basic." tag="StringOperations#StringOperations.vbp" />
     </sampleGroup>
     <sampleGroup title="Controls">
-        <sample title="Controls Showcase" description="Project for testing and using all basic RAD Basic Controls." tag="ControlsShowCase#ControlsShowCase.vbp" />
+        <sample title="Basic Controls Showcase" description="Project for testing and using all basic RAD Basic Controls." tag="ControlsShowCase#ControlsShowCase.vbp" />
+        <sample title="Rich Textbox Control" description="Project using Rich Textbox Control (which allows rich text formatting)." tag="RichTextboxControl#RichTextboxControl.vbp" />
         <sample title="User Control Demo" description="Project demo of creation of Users Control." tag="UserControlDemo#UserControlDemo.vbp" />
     </sampleGroup>
     <sampleGroup title="ActiveX Controls">
-        <sample title="PDF Viewer" description="Project for testing PDF viewing functionality using Acrobat ActiveX control." tag="BasicPDFViewer#BasicPDFViewer.vbp" />
+        <sample title="PDF Viewer" featured="true" description="Project for testing PDF viewing functionality using Acrobat ActiveX control." tag="BasicPDFViewer#BasicPDFViewer.vbp" />
+        <sample title="RB OCX UCPanel" featured="true" description="Project for a User Control implementing a ActiveX control (OCX file)." tag="RBOCXUCPanel#RBOCXUCPanel.vbp" />
     </sampleGroup>  
 </samples>

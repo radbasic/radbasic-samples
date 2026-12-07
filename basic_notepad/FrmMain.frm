@@ -49,13 +49,17 @@ Attribute VB_PredeclaredId = True
 Attribute VB_Exposed = False
 Option Explicit
 
+Private Const MARGIN_IN_TWIPS As Integer = 15
+Private Sub Form_Resize()
+    ' Readjust main TextBox
+    Text1.Width = Me.ScaleWidth - MARGIN_IN_TWIPS
+    Text1.Height = Me.ScaleHeight - MARGIN_IN_TWIPS
+End Sub
+
 Private Sub MenuEditFind_Click()
     FrmFind.Show
 End Sub
 
 Private Sub MenuHelpAbout_Click()
-    Rem MsgBox "Basic Notepad 1.0"
     FrmAbout.Show
-    
-    
 End Sub
