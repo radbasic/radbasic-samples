@@ -1,0 +1,4 @@
+arch=x86
+profiles=x86
+VisualStylesEnabled=False
+PostBuildEvent=copy /Y "$(ProjectDir)\database-sample.mdb" "$(TargetDir)"

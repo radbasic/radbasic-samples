@@ -16,5 +16,8 @@
     <sampleGroup title="ActiveX Controls">
         <sample title="PDF Viewer" featured="true" description="Project for testing PDF viewing functionality using Acrobat ActiveX control." tag="BasicPDFViewer#BasicPDFViewer.vbp" />
         <sample title="RB OCX UCPanel" featured="true" description="Project for a User Control implementing a ActiveX control (OCX file)." tag="RBOCXUCPanel#RBOCXUCPanel.vbp" />
-    </sampleGroup>  
+    </sampleGroup>
+    <sampleGroup title="Databases">
+        <sample title="DataGrid Control" featured="true" description="Project using DataGrid control along with database connectivity." tag="DataGridDB#DataGridDB.vbp" />
+    </sampleGroup>
 </samples>
